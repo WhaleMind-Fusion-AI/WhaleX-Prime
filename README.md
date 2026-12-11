@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:9945FF&height=200&section=header&text=WhaleX%20Prime&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=AI%20Trading%20Intelligence&descSize=20&descAlignY=58" alt="WhaleX Prime" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/whalex-prime-logo.gif" alt="WhaleX Prime logo" width="180" />
+</p>
+
 <h3 align="center">CeFi and DeFi. Wallets. Automated bots.<br/>AI that sees the whales — and the manipulation.</h3>
 
 <p align="center">
