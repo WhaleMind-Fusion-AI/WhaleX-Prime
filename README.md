@@ -37,7 +37,7 @@ WhaleX Prime supports coins on **most networks** — including **Solana, Ethereu
 <tr>
 <td width="50%" valign="top">
 
-#### 🗺️ WhaleX Map
+#### 🗺️ WhaleX Prime Map
 A live bubble map of every holder of a token across **Solana, Ethereum, BNB Chain and Base** — each wallet sized by what it holds, with the links between wallets revealed. Linked clusters and hidden team wallets surface instantly, scored by a 0–100 health index.
 
 </td>
@@ -142,13 +142,13 @@ Thousands of assets in one living view — crypto and equities — showing where
 </td>
 <td width="33%" valign="top">
 
-#### 🔮 WhaleX Predict
+#### 🔮 WhaleX Prime Predict
 AI market forecasts for tomorrow and next week, with community voting and a public scoreboard.
 
 </td>
 <td width="33%" valign="top">
 
-#### 📰 WhaleX Intelligence
+#### 📰 WhaleX Prime Intelligence
 Breaking news from trusted sources, read by AI, with each coin's move since the news.
 
 </td>
